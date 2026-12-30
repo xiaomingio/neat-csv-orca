@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 2,
+  "id": "neat-csv",
+  "name": "Neat CSV",
+  "version": "0.2.0",
+  "description": "Open large CSV and TSV files quickly. Edit in a spreadsheet, or use aligned, color-coded text with block editing.",
+  "author": {
+    "name": "xiaomingio"
+  },
+  "license": "AGPL-3.0-only",
+  "repository": "https://github.com/xiaomingio/neat-csv.git",
+  "publisher": "xiaomingio",
+  "execution": "sandboxed-ui",
+  "capabilities": [
+    {
+      "kind": "storage:own"
+    }
+  ],
+  "engines": {
+    "orca": ">=1.4.248"
+  },
+  "contributes": {
+    "customEditors": [
+      {
+        "id": "neat-csv-editor",
+        "title": "Neat CSV",
+        "entry": "dist/index.html",
+        "contentKind": "text",
+        "frame": "isolated",
+        "extensions": [
+          ".csv",
+          ".tsv"
+        ]
+      }
+    ]
+  }
+}
